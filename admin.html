@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin - Yangi mahsulot qo'shish</title>
+    <link rel="stylesheet" href="./admin.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Yangi mahsulot qo'shish</h1>
+      <form id="productForm">
+        <label for="name">Nomi *</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="category">Kategoriya *</label>
+        <input
+          type="text"
+          id="category"
+          name="category"
+          required
+          placeholder="Masalan: Computers, Phones"
+        />
+
+        <label for="price">Narxi ($) *</label>
+        <input
+          type="number"
+          id="price"
+          name="price"
+          step="0.01"
+          required
+          min="0"
+        />
+
+        <label for="description">Tavsif</label>
+        <textarea id="description" name="description" rows="4"></textarea>
+
+        <label for="image">Rasm fayli yuklang *</label>
+        <input type="file" id="image" name="image" accept="image/*" required />
+
+        <label for="stock">Qoldiq soni *</label>
+        <input type="number" id="stock" name="stock" required min="0" />
+
+        <label for="rating">Reyting (0-5) *</label>
+        <input
+          type="number"
+          id="rating"
+          name="rating"
+          step="0.1"
+          min="0"
+          max="5"
+          required
+        />
+
+        <button type="submit">Mahsulotni qo'shish</button>
+      </form>
+
+      <div id="message"></div>
+    </div>
+
+    <script src="./admin.js"></script>
+  </body>
+</html>
